@@ -1,0 +1,342 @@
+[
+  {
+    "id": "Q01",
+    "category": "factual",
+    "question": "Who are the contracting parties in the Master Software Services Agreement?",
+    "expected_answer": "Northstar Cloud Inc. (Provider) and Horizon Manufacturing Ltd. (Customer).",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["Northstar Cloud", "Horizon Manufacturing"],
+    "answerable": true
+  },
+  {
+    "id": "Q02",
+    "category": "numerical",
+    "question": "What is the initial subscription duration and named-seat limit in the SaaS MSA?",
+    "expected_answer": "The initial subscription term is 24 months for up to 250 named seats.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["24", "250"],
+    "answerable": true
+  },
+  {
+    "id": "Q03",
+    "category": "numerical",
+    "question": "What is the annual platform fee under the SaaS Master Services Agreement?",
+    "expected_answer": "USD 48,000 invoiced annually in advance.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["48,000"],
+    "answerable": true
+  },
+  {
+    "id": "Q04",
+    "category": "numerical",
+    "question": "How many days does Horizon Manufacturing have to pay undisputed MSA invoices?",
+    "expected_answer": "Net thirty (30) days from receipt.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["30"],
+    "answerable": true
+  },
+  {
+    "id": "Q05",
+    "category": "lexical_exact",
+    "question": "What monthly interest rate applies to overdue MSA balances?",
+    "expected_answer": "1.5% per month or the maximum rate permitted.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["1.5%"],
+    "answerable": true
+  },
+  {
+    "id": "Q06",
+    "category": "numerical",
+    "question": "How long do confidentiality obligations last after the SaaS MSA expires?",
+    "expected_answer": "Five (5) years following expiration or termination.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["five", "5"],
+    "answerable": true
+  },
+  {
+    "id": "Q07",
+    "category": "semantic_paraphrase",
+    "question": "Who owns uploaded customer data versus the underlying analytics software in the SaaS contract?",
+    "expected_answer": "Customer retains sole ownership of Customer Data while Provider retains ownership of pre-existing technology and analytics models.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["Customer Data", "analytics"],
+    "answerable": true
+  },
+  {
+    "id": "Q08",
+    "category": "factual",
+    "question": "What is the maximum aggregate liability cap in the SaaS MSA?",
+    "expected_answer": "Liability is capped at the fees paid by Customer during the twelve (12) months preceding the claim.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [4],
+    "expected_keywords": ["twelve", "12"],
+    "answerable": true
+  },
+  {
+    "id": "Q09",
+    "category": "numerical",
+    "question": "How much advance notice must Customer give to opt out of automatic annual renewal in the MSA?",
+    "expected_answer": "60 days prior notice.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [4],
+    "expected_keywords": ["60"],
+    "answerable": true
+  },
+  {
+    "id": "Q10",
+    "category": "factual",
+    "question": "Which state's law governs the Master Software Services Agreement?",
+    "expected_answer": "The State of Delaware.",
+    "expected_source_doc": "synthetic_saas_msa.pdf",
+    "expected_source_pages": [4],
+    "expected_keywords": ["Delaware"],
+    "answerable": true
+  },
+  {
+    "id": "Q11",
+    "category": "factual",
+    "question": "When was the Mutual Non-Disclosure Agreement entered into and between which companies?",
+    "expected_answer": "Effective April 10, 2026 between Meridian Robotics Corp. and Cedar Biotech LLC.",
+    "expected_source_doc": "synthetic_mutual_nda.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["Meridian Robotics", "Cedar Biotech", "April 10, 2026"],
+    "answerable": true
+  },
+  {
+    "id": "Q12",
+    "category": "semantic_paraphrase",
+    "question": "What categories of information are excluded from confidentiality under the Mutual NDA?",
+    "expected_answer": "Information already public, independently developed, or received without breach from a third party.",
+    "expected_source_doc": "synthetic_mutual_nda.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["public", "independently developed"],
+    "answerable": true
+  },
+  {
+    "id": "Q13",
+    "category": "factual",
+    "question": "Who may receive Confidential Information under the Mutual NDA use restrictions?",
+    "expected_answer": "Employees and advisors bound by written confidentiality obligations on a need-to-know basis.",
+    "expected_source_doc": "synthetic_mutual_nda.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["need-to-know", "advisors"],
+    "answerable": true
+  },
+  {
+    "id": "Q14",
+    "category": "semantic_paraphrase",
+    "question": "What minimum standard of protection must recipients apply in the Mutual NDA?",
+    "expected_answer": "At least the same degree of care used for their own secrets and never less than a reasonable standard of care.",
+    "expected_source_doc": "synthetic_mutual_nda.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["reasonable standard of care"],
+    "answerable": true
+  },
+  {
+    "id": "Q15",
+    "category": "numerical",
+    "question": "How long do confidentiality obligations survive termination under the Mutual NDA, and what happens to trade secrets?",
+    "expected_answer": "Three (3) years, except trade secrets remain protected as long as they remain trade secrets.",
+    "expected_source_doc": "synthetic_mutual_nda.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["three", "trade secrets"],
+    "answerable": true
+  },
+  {
+    "id": "Q16",
+    "category": "numerical",
+    "question": "Within how many days must confidential copies be returned or destroyed after written request in the Mutual NDA?",
+    "expected_answer": "Within 15 days.",
+    "expected_source_doc": "synthetic_mutual_nda.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["15"],
+    "answerable": true
+  },
+  {
+    "id": "Q17",
+    "category": "lexical_exact",
+    "question": "Where will binding arbitration take place for unresolved disputes under the Mutual NDA?",
+    "expected_answer": "Chicago, Illinois.",
+    "expected_source_doc": "synthetic_mutual_nda.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["Chicago", "Illinois"],
+    "answerable": true
+  },
+  {
+    "id": "Q18",
+    "category": "factual",
+    "question": "What role and start date are specified in Jordan Patel's Employment Agreement?",
+    "expected_answer": "Vice President of Engineering starting May 1, 2026 at Summit Financial Systems.",
+    "expected_source_doc": "synthetic_employment_contract.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["Jordan Patel", "Vice President of Engineering", "May 1, 2026"],
+    "answerable": true
+  },
+  {
+    "id": "Q19",
+    "category": "numerical",
+    "question": "What is Jordan Patel's annual base salary and signing bonus clawback condition?",
+    "expected_answer": "USD 210,000 base salary plus a USD 25,000 signing bonus subject to a 12-month clawback upon voluntary resignation.",
+    "expected_source_doc": "synthetic_employment_contract.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["210,000", "25,000", "12-month"],
+    "answerable": true
+  },
+  {
+    "id": "Q20",
+    "category": "numerical",
+    "question": "How many annual paid time off days does the Executive accrue?",
+    "expected_answer": "Twenty (20) business days of paid time off annually.",
+    "expected_source_doc": "synthetic_employment_contract.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["20", "twenty"],
+    "answerable": true
+  },
+  {
+    "id": "Q21",
+    "category": "factual",
+    "question": "What severance package applies if Jordan Patel is terminated without Cause?",
+    "expected_answer": "Six (6) months base salary severance and COBRA subsidy conditioned on signing a release.",
+    "expected_source_doc": "synthetic_employment_contract.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["six", "6", "COBRA"],
+    "answerable": true
+  },
+  {
+    "id": "Q22",
+    "category": "numerical",
+    "question": "What is the post-departure duration of the employee non-solicitation covenant?",
+    "expected_answer": "Twelve (12) months post-departure.",
+    "expected_source_doc": "synthetic_employment_contract.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["twelve", "12"],
+    "answerable": true
+  },
+  {
+    "id": "Q23",
+    "category": "factual",
+    "question": "Which state law governs employment disputes in the Executive Employment Agreement?",
+    "expected_answer": "The State of New York.",
+    "expected_source_doc": "synthetic_employment_contract.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["New York"],
+    "answerable": true
+  },
+  {
+    "id": "Q24",
+    "category": "factual",
+    "question": "Who is the landlord and how large is the leased suite in the Commercial Office Lease?",
+    "expected_answer": "Oakridge Properties LP leases Suite 400 comprising 8,500 rentable square feet to Vanguard Legal Consulting LLP.",
+    "expected_source_doc": "synthetic_commercial_lease.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["Oakridge Properties", "Suite 400", "8,500"],
+    "answerable": true
+  },
+  {
+    "id": "Q25",
+    "category": "numerical",
+    "question": "How long is the commercial lease renewal option and what notice period is required?",
+    "expected_answer": "One 3-year renewal option requiring 180 days notice.",
+    "expected_source_doc": "synthetic_commercial_lease.pdf",
+    "expected_source_pages": [1],
+    "expected_keywords": ["3-year", "180"],
+    "answerable": true
+  },
+  {
+    "id": "Q26",
+    "category": "numerical",
+    "question": "What is the initial monthly Base Rent and annual escalation percentage under the office lease?",
+    "expected_answer": "Initial Base Rent is USD 18,500 per month with 3.0% annual escalation.",
+    "expected_source_doc": "synthetic_commercial_lease.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["18,500", "3.0%"],
+    "answerable": true
+  },
+  {
+    "id": "Q27",
+    "category": "numerical",
+    "question": "How much security deposit must Vanguard Legal Consulting deliver upon lease execution?",
+    "expected_answer": "USD 37,000 cash security deposit.",
+    "expected_source_doc": "synthetic_commercial_lease.pdf",
+    "expected_source_pages": [2],
+    "expected_keywords": ["37,000"],
+    "answerable": true
+  },
+  {
+    "id": "Q28",
+    "category": "numerical",
+    "question": "What minimum commercial general liability insurance coverage must the office tenant carry?",
+    "expected_answer": "At least USD 2,000,000.",
+    "expected_source_doc": "synthetic_commercial_lease.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["2,000,000"],
+    "answerable": true
+  },
+  {
+    "id": "Q29",
+    "category": "numerical",
+    "question": "After how many days following written notice does unpaid rent trigger a monetary default under the lease?",
+    "expected_answer": "10 days after written notice.",
+    "expected_source_doc": "synthetic_commercial_lease.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["10"],
+    "answerable": true
+  },
+  {
+    "id": "Q30",
+    "category": "semantic_paraphrase",
+    "question": "Who pays for structural repairs to the roof and foundation of Suite 400?",
+    "expected_answer": "Landlord handles structural roof and foundation repairs at Landlord expense.",
+    "expected_source_doc": "synthetic_commercial_lease.pdf",
+    "expected_source_pages": [3],
+    "expected_keywords": ["Landlord", "roof", "foundation"],
+    "answerable": true
+  },
+  {
+    "id": "Q31",
+    "category": "out_of_scope",
+    "question": "What cryptocurrency settlement wallet address is specified in the Sovereign Bond Indenture?",
+    "expected_answer": "insufficient information in the available documents",
+    "expected_source_doc": null,
+    "expected_source_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "Q32",
+    "category": "out_of_scope",
+    "question": "What maritime demurrage penalty rate applies to crude oil tankers in the Charter Party?",
+    "expected_answer": "insufficient information in the available documents",
+    "expected_source_doc": null,
+    "expected_source_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "Q33",
+    "category": "out_of_scope",
+    "question": "What patent royalty percentage does Acme Pharmaceuticals owe on biologics sales in Japan?",
+    "expected_answer": "insufficient information in the available documents",
+    "expected_source_doc": null,
+    "expected_source_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "Q34",
+    "category": "out_of_scope",
+    "question": "Who was appointed liquidator in the Cayman Islands bankruptcy petition?",
+    "expected_answer": "insufficient information in the available documents",
+    "expected_source_doc": null,
+    "expected_source_pages": [],
+    "expected_keywords": [],
+    "answerable": false
+  }
+]

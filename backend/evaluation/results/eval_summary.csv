@@ -1,0 +1,5 @@
+mode,questions_total,answerable_questions,out_of_scope_questions,retrieval_precision,retrieval_recall,context_relevance,provenance_hit_rate,abstention_gate_accuracy,faithfulness,answer_correctness,citation_correctness,hallucination_free_rate,latency_mean_ms,latency_p95_ms
+dense_only,34,30,4,0.2,1.0,0.1442,1.0,NA,NA,NA,NA,NA,15.93,25.3
+bm25_only,34,30,4,0.1978,0.9667,0.1507,0.9667,NA,NA,NA,NA,NA,1.52,2.26
+hybrid,34,30,4,0.2,1.0,0.1447,1.0,NA,NA,NA,NA,NA,14.98,23.3
+hybrid_reranker,34,30,4,0.2,1.0,0.1447,1.0,1.0,NA,NA,NA,NA,423.07,523.24

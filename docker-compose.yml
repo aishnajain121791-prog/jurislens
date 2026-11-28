@@ -1,0 +1,50 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: jurislens-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      BACKEND_HOST: "0.0.0.0"
+      BACKEND_PORT: "8000"
+      DATABASE_URL: "sqlite:////app/data/db/legal_doc_intel.db"
+      UPLOAD_DIR: "/app/uploads"
+      VECTOR_STORE_DIR: "/app/data/vectors/vector_store"
+      BM25_INDEX_DIR: "/app/data/vectors/bm25_index"
+    ports:
+      - "8000:8000"
+    volumes:
+      - jurislens_db:/app/data/db
+      - jurislens_uploads:/app/uploads
+      - jurislens_vectors:/app/data/vectors
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ""
+    container_name: jurislens-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "5173:80"
+
+volumes:
+  jurislens_db:
+    driver: local
+  jurislens_uploads:
+    driver: local
+  jurislens_vectors:
+    driver: local

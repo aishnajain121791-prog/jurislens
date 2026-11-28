@@ -1,0 +1,31 @@
+[project]
+name = "legal-doc-intelligence-backend"
+version = "0.1.0"
+description = "Backend API for Legal Document Intelligence System"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = [
+    "bandit>=1.7.9",
+    "pip-audit>=2.7.3",
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+]
+
+[tool.bandit]
+exclude_dirs = ["tests", ".venv", "alembic"]
+skips = ["B101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"alembic/versions/*.py" = ["E501", "I001"]
